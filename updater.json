@@ -1,11 +1,11 @@
 {
-  "version": "1.0.1",
-  "notes": "CSTracker v1.0.1 release: Timeline page updates and bug fixes.",
-  "pub_date": "2026-12-17T20:31:00Z",
+  "version": "1.0.2",
+  "notes": "CSTracker v1.0.2 release: Timeline page updates and bug fixes.",
+  "pub_date": "2026-12-17T21:44:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdUM4eVBVdndKUkVEZ2QramE5cHBxOTZkQ05USmpNclphaTN4WkkzRCtiNFBPVkR1N1plbEF2cWk0VXJXSzArNW5hbG5ic1JURmhyeDd4M1p2QjJQSWRITThDNlIzQ1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM5NDUzCWZpbGU6Q1NUcmFja2VyXzEuMC4xX3g2NF9lbi1VUy5tc2kKWUlUYjJHUkxmRHAwdjF4RmlZczNLQk4vdFBFWEs1YU54VWFUeDR1NGRrdE1tckk2dEk0RExKSGttWTZnR0ZMc1Bud2JVNlQzL1luNkxKSTdBU2VDRGc9PQo=",
-      "url": "https://github.com/Hurtz27/cstracker-releases/releases/download/v1.0.1/CSTracker_1.0.1_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdUM4eVBVdndKUkVCK2F3NnVNWUpUQ0p1QityZE8zZUk5TDZNRXBrc01sUURJMHkwbmdZM1dhWmcyblZ6QlRTT1czK0JVdUh2T1hwNWF3ajhQL3JXV3pjanZUZE9Fc0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQzODM0CWZpbGU6Q1NUcmFja2VyXzEuMC4yX3g2NF9lbi1VUy5tc2kKTy85MzNSWWhmTzdMZ3M5VnNvb3FPMnFMSm5GWUtzRGFHRkpNSDRUbS9VQm5LMTFqbDRybzBLVkloMDhwczFuQU0wMmNLbVdEeTlaL1UyMVR0ajlwQUE9PQo=",
+      "url": "https://github.com/Hurtz27/cstracker-releases/releases/download/v1.0.2/CSTracker_1.0.2_x64_en-US.msi"
     }
   }
 }
