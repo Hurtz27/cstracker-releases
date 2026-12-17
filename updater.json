@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0",
-  "notes": "CSTracker v1.0.0 production release: added Timeline view, report recipients & auto-complete enhancements, personnel directory & tracking grid improvements, and daily/weekly reminder updates.",
-  "pub_date": "2026-12-17T20:18:00Z",
+  "version": "1.0.1",
+  "notes": "CSTracker v1.0.1 release: Timeline page updates and bug fixes.",
+  "pub_date": "2026-12-17T20:31:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdUM4eVBVdndKUkZmOVFXRHNtaVlyR3lCb3lWbGt5RHU5MDM4aS8wU2Y1ZEozR3lWazdISGJhaHFURmFwNFd2ZlMvZHliQm85eDQySXd6SlZ4dUV1bExaZ2lvVHF6YlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM4NjQ4CWZpbGU6Q1NUcmFja2VyXzEuMC4wX3g2NF9lbi1VUy5tc2kKZEZpQUxMdURnZmNFaTVqMEtCb3lqaHdvNUlQVFZTdXIycFo1RkxlT0dTY2Z2a1Jlek1rdHRLdGphMmE1bHRQSGdaTStJaTlVV1RhU2ZmMFN4ZjBpQmc9PQo=",
-      "url": "https://github.com/Hurtz27/cstracker-releases/releases/download/v1.0.0/CSTracker_1.0.0_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdUM4eVBVdndKUkVEZ2QramE5cHBxOTZkQ05USmpNclphaTN4WkkzRCtiNFBPVkR1N1plbEF2cWk0VXJXSzArNW5hbG5ic1JURmhyeDd4M1p2QjJQSWRITThDNlIzQ1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM5NDUzCWZpbGU6Q1NUcmFja2VyXzEuMC4xX3g2NF9lbi1VUy5tc2kKWUlUYjJHUkxmRHAwdjF4RmlZczNLQk4vdFBFWEs1YU54VWFUeDR1NGRrdE1tckk2dEk0RExKSGttWTZnR0ZMc1Bud2JVNlQzL1luNkxKSTdBU2VDRGc9PQo=",
+      "url": "https://github.com/Hurtz27/cstracker-releases/releases/download/v1.0.1/CSTracker_1.0.1_x64_en-US.msi"
     }
   }
 }
